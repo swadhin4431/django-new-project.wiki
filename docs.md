@@ -43,17 +43,15 @@ The following image shows the steps of Python code compilation:
 
 Python code can be executed in two ways, one we can open the Python console (command-line mode) and write our code line by line, which executes the code line by line. The second way is to put all your code into a single file then execute the script. The following example shows how command-line mode works, you type the programs then interpreter prints the result:
 
-`$ python`
+```
+$ python
+Python 3.5.2 (default, Nov 12 2018, 13:43:14)
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> print("Welcome to Python World!!!!")
+Welcome to Python World!!!!
+```
 
-`Python 3.5.2 (default, Nov 12 2018, 13:43:14)`
-
-`[GCC 5.4.0 20160609] on linux`
-
-`Type "help", "copyright", "credits" or "license" for more information.`
-
-`>>> print("Welcome to Python World!!!!")`
-
-`Welcome to Python World!!!!`
 
 In the above command, Python command starts the Python console application. The next two lines contain the start messages, which is the default start message from the Python interpreter. The next line starts with >>>, it is the prompt that indicates it is ready. We write print ("Welcome to Python World!!!!"), and the interpreter replies Welcome to Python World!!!!.
 
