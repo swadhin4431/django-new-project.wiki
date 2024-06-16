@@ -1,35 +1,35 @@
-[CHAPTER 1](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#c01)
-[Basics of Python](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#c01)
+# [CHAPTER 1]
+## [Basics of Python]
 Python is a programming language that lets you work quickly and integrate systems more effectively. It has many applications, such as data analysis, web development, and app development. It has dynamic and strong data type, which can be managed and defined easily.
 
 For microservices, we require basic knowledge of Django. This book is about microservices with Django, and to use Django you should know about Python. Thus, we'll cover the basics of Python in this chapter.
 
-[Structure](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s1a)
-Introduction of Python programming language
-Definition of variables, expressions and statements
-Statements
-Operations on strings
-Functions
-Python type conversion functions
-User defined functions
-Execution flow of program
-Scope of the variable
-"if" conditional statement with nested conditions
-The for and while loops
-Advanced data types of Python
-List
-List built-in functions
-Tuple
-Dictionaries
-Dictionaries built-in functions
-Python data type set
-List comprehension
-Iterators and generators
-Additional – PEP8 style guide for Python code
-[Objective](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s2a)
+## [Structure]
+* Introduction of Python programming language
+* Definition of variables, expressions and statements
+* Statements
+* Operations on strings
+* Functions
+* Python type conversion functions
+* User defined functions
+* Execution flow of program
+* Scope of the variable
+* "if" conditional statement with nested conditions
+* The for and while loops
+* Advanced data types of Python
+* List
+* List built-in functions
+* Tuple
+* Dictionaries
+* Dictionaries built-in functions
+* Python data type set
+* List comprehension
+* Iterators and generators
+* Additional – PEP8 style guide for Python code
+## [Objective]
 This chapter covers all the basic concepts of Python and these are enough to understand Django. At the end of this chapter, you can easily understand variable definition, functions, statements, advance data type, code blocks, flow of the program and coding standard. All the topics are covered with real life examples and executable code.
 
-[Introduction of Python programming language](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s3a)
+[Introduction of Python programming language]
 You must have heard about many programming languages, Python is one of them.
 
 Python is one of the dynamic programming languages compared to other languages such as Java, Perl, PHP, and Ruby. It is often termed as a scripting language. It provides support for automatic memory management, multiple programming paradigms, and implements the basic concepts of object-oriented programming (OOP). Python executes its code line by line, thus it is known as an interpreter language.
@@ -37,23 +37,23 @@ Python is one of the dynamic programming languages compared to other languages s
 The interpreter functionality lets it read a program and execute one line at a time.
 
 The following image shows the steps of Python code compilation:
+![image](https://github.com/swadhin4431/django-new-project/assets/68328699/7f215883-b4fa-4f00-b8dd-b6aefb8fc19e)
 
-
-Figure 1.1: Python code compilation steps
+                       Figure 1.1: Python code compilation steps
 
 Python code can be executed in two ways, one we can open the Python console (command-line mode) and write our code line by line, which executes the code line by line. The second way is to put all your code into a single file then execute the script. The following example shows how command-line mode works, you type the programs then interpreter prints the result:
 
-$ python
+`$ python`
 
-Python 3.5.2 (default, Nov 12 2018, 13:43:14)
+`Python 3.5.2 (default, Nov 12 2018, 13:43:14)`
 
-[GCC 5.4.0 20160609] on linux
+`[GCC 5.4.0 20160609] on linux`
 
-Type "help", "copyright", "credits" or "license" for more information.
+`Type "help", "copyright", "credits" or "license" for more information.`
 
->>> print("Welcome to Python World!!!!")
+`>>> print("Welcome to Python World!!!!")`
 
-Welcome to Python World!!!!
+`Welcome to Python World!!!!`
 
 In the above command, Python command starts the Python console application. The next two lines contain the start messages, which is the default start message from the Python interpreter. The next line starts with >>>, it is the prompt that indicates it is ready. We write print ("Welcome to Python World!!!!"), and the interpreter replies Welcome to Python World!!!!.
 
