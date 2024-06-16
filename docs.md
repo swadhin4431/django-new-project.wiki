@@ -39,7 +39,7 @@ The interpreter functionality lets it read a program and execute one line at a t
 The following image shows the steps of Python code compilation:
 ![image](https://github.com/swadhin4431/django-new-project/assets/68328699/7f215883-b4fa-4f00-b8dd-b6aefb8fc19e)
 
-                       Figure 1.1: Python code compilation steps
+           Figure 1.1: Python code compilation steps
 
 Python code can be executed in two ways, one we can open the Python console (command-line mode) and write our code line by line, which executes the code line by line. The second way is to put all your code into a single file then execute the script. The following example shows how command-line mode works, you type the programs then interpreter prints the result:
 
@@ -53,463 +53,350 @@ Welcome to Python World!!!!
 ```
 
 
-In the above command, Python command starts the Python console application. The next two lines contain the start messages, which is the default start message from the Python interpreter. The next line starts with >>>, it is the prompt that indicates it is ready. We write print ("Welcome to Python World!!!!"), and the interpreter replies Welcome to Python World!!!!.
+In the above command, Python command starts the Python console application. The next two lines contain the start messages, which is the default start message from the Python interpreter. The next line starts with >>>, it is the prompt that indicates it is ready. We write `print ("Welcome to Python World!!!!")`, and the interpreter replies Welcome to `Python World!!!!.`
 
-Alternatively, we can write a program inside a file and execute the file. That file is called a script. For example, we create a file first_python_script.py with the following code:
+Alternatively, we can write a program inside a file and execute the file. That file is called a script. For example, we create a file `first_python_script.py` with the following code:
 
-print( "Welcome to Python World!!!!" )
+`print( "Welcome to Python World!!!!" )`
 
-As per convention, the names of files which contain Python should end with .py. To execute the program, we have to tell the interpreter the name of the script:
+As per convention, the names of files which contain Python should end with `.py`. To execute the program, we have to tell the interpreter the name of the script:
 
-$ python first_python_script.py
+`$ python first_python_script.py`
 
 Welcome to Python World!!!!
 
-[Definition of variables, expressions, and statements](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s4a)
+## [Definition of variables, expressions, and statements]
 As we know, Python is a dynamic programming language. Compared to other languages like C, C++ or Java, In Python, we are not bound to define data type at the time of defining any variable. Please refer to the examples mentioned below:
 
-Let's take an example of string definition:
+* Let's take an example of string definition:
+```
 >>> a = "Hello Shayank"
-
 >>> type(a)
-
 <class 'str'>
-
->>> print(a)
-
+>>> print(a
 Hello Shayank
-
-Let's take an example of integer definition:
+```
+* Let's take an example of integer definition:
+```
 >>> a = 5
-
 >>> type(a)
-
 <class 'int'>
-
 >>> print(a)
-
 5
-
-Let's take an example of float definition:
+```
+* Let's take an example of float definition:
+```
 >>> a = 5.0
-
 >>> type(a)
-
 <class 'float'>
-
 >>> print(a)
-
 5.0
-
-Let's take an example of Boolean definition:
+```
+* Let's take an example of Boolean definition:
+```
 >>> a = True
-
 >>> type(a)
-
 <class 'bool'>
-
 >>> print(a)
-
 True
-
-In the above mentioned examples, type() method is used. It is a built-in method in Python, which is used to know the data type of the variable. The syntax is type(variable) as mentioned in the above example.
+```
+In the above mentioned examples, `type()`method is used. It is a built-in method in Python, which is used to know the data type of the variable. The syntax is `type(variable)` as mentioned in the above example.
 
 There are few ways in Python which are not allowed to define the variable; if we use these ways, it will throw a syntax error:
-
+```
 >>> 09var = "program" File "<stdin>", line 1
-
 09var = "program"
-
 ^
-
 SyntaxError: invalid syntax
-
 >>> variable$ = 1000000
-
 File "<stdin>", line 1
-
 variable$ = 1000000
-
 ^
-
 SyntaxError: invalid syntax
 
 >>> class = "test hello"
-
 File "<stdin>", line 1
-
 class = "test hello"
-
 ^
-
 SyntaxError: invalid syntax
-
-09var is not allowed because the variable name does not start with a letter. variable$ is gives an error because it contains the special symbol, that dollar sign. But you may be thinking why not class?
+```
+`09var` is not allowed because the variable name does not start with a letter. variable$ is gives an error because it contains the special symbol, that dollar sign. But you may be thinking why not class?
 
 It is through error because the class belongs to the Python keywords list. Keywords are special words that define the rules of language and the structure. Thus, we cannot use them as variable names.
 
 Python has the following reserved keywords:
+![image](https://github.com/swadhin4431/django-new-project/assets/68328699/97de90aa-1011-4cc6-8207-8e028f71fc92)
 
-
-[Statements](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s5a)
+## [Statements]
 Instructions written in Python are called statements; these statements are executed by the Python interpreter. In the Python language, statements are divided into two types: print and assignment. When we write a statement on the console screen, it runs and displays the output. The script can contain one or many statements in the file. If it contains more than one statement, then the interpreter executes and prints the output one at a time just as the statements execute.
 
 Example of the script is as follows:
 
+```
 print("Hi")
-
 variable1 = 35
-
 print(variable1)
-
+```
 We will get the following output for the above code snippet:
-
+```
 Hi
-
 3
-
-[Operations on strings](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s6a)
+```
+## [Operations on strings]
 If we consider some other languages like C, C++, or Java, they don't allow performing mathematical operations on strings data type variable and the strings as numbers. The following are not allowed (assuming that message has type string):
-
+```
 shayank-1
-
 "shayank"/123
-
 shayank*"jain"
-
 "415"+2
+```
 
 Python has allowed the + operator which also works with strings. In Python, if we use the + operator for strings, it represents concatenation, which means, it joins values. For example:
-
+```
 variable1 = "I am"
-
 variable2 = " Python Developer"
-
 print (variable1 + variable2)
+```
+As expected, the output of this program is `I am Python Developer`. Note that there is a space before the word Python; it is counted as part of the string by the interpreter. The other operator is `*` that performs repetition of the string.
 
-As expected, the output of this program is I am Python Developer. Note that there is a space before the word Python; it is counted as part of the string by the interpreter. The other operator is * that performs repetition of the string.
+For example, one value should be a string and others have to be an integer. `2*3` is equivalent to `2+2+2`, so as expected,`"Shayank"*3 is "Shayank"+"Shayank"+"Shayank"`.
 
-For example, one value should be a string and others have to be an integer. 2*3 is equivalent to 2+2+2, so as expected, "Shayank"*3 is "Shayank"+"Shayank"+"Shayank".
-
-[Functions](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s7a)
-In the previous examples, we used the type() function:
-
+## [Functions]
+In the previous examples, we used the `type()` function:
+```
 >>> type("45")
-
 <type 'str'>
-
+```
 In a function, it takes an argument and produces a result in return. The result is called the return value. We can also assign return value to a variable:
-
+```
 >>> value1 = type("24")
-
 >>> print(value1)
-
 <type 'str'>
-
-Now, let's see another built-in function, that is, id(). In this function, we have to pass the parameters to get the output, so as a parameter; we can pass any value or a variable. In the result of this function, it returns an integer value, which works as a unique value. When we define any value has an ID, it is always a unique number that is related to where it is stored in the memory of the computer.
-
+```
+Now, let's see another built-in function, that `is, id()`. In this function, we have to pass the parameters to get the output, so as a parameter; we can pass any value or a variable. In the result of this function, it returns an integer value, which works as a unique value. When we define any value has an ID, it is always a unique number that is related to where it is stored in the memory of the computer.
+```
 >>> id(56)
-
 145387862
-
 >>> value1 = 56
-
 >>> id(value1)
-
 145387862
-
-[Python type conversion functions](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s8a)
+```
+## [Python type conversion functions]
 Type conversion is the functionality, which is available in many languages. It is the concept which converts the variable or value from one data type to another data type. In Python, few built-in functions are available for type conversion, which we have discussed in below mentioned examples:
-
+```
 >>> int("90")
-
 90
-
+```
 Let's see a string example:
-
+```
 >>> int("Hello")
-
 ValueError: invalid literal for int(): Hello
-
-It can also convert float values to integers, but it removes the fractional part:
-
+```
+It can also convert `float` values to integers, but it removes the fractional part:
+```
 >>> int(9.99999)
-
 9
-
 >>> int(-4.9)
-
 -4
-
+```
 If we use float function then it converts integers and strings to floating-point numbers:
-
+```
 >>> float(24)
-
 24.0
-
 >>> float("7.9059")
-
 7.9059
-
+```
 Let's use str function:
-
+````
 >>> str(78)
-
 '78'
-
 >>> str(4.4765)
-
 '4.4765'
-
-[User-defined functions](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s9a)
+````
+## [User-defined functions]
 In this concept, we can define a function in our way. In simple words, we can create scenario wise function. These blocks of code are called user-defined functions. To understand this concept, let's look at an example:
 
+````
 def Function_Name(LIST OF PARAMETERS):
-
-STATEMENTS
-
+    STATEMENTS
+````
 Here is the example of user-defined function without parsing the parameters:
-
+```
 def welcome():
-
 print("Welcome to the Python world")
-
-Here, welcome() is the name of a user-defined function. The empty parentheses indicate that it will execute without parameters parsing. It contains a single statement, which produces the outputs is Welcome to the Python world. In the below mentioned example we can see the definition and calling of the function:
-
+```
+Here, `welcome()` is the name of a user-defined function. The empty parentheses indicate that it will execute without parameters parsing. It contains a single statement, which produces the outputs is `Welcome to the Python world`. In the below mentioned example we can see the definition and calling of the function:
+```
 def sum_fun(value1, value2):
-
-return value1+value2
-
+    return value1+value2
 sum_fun(4,6) # Way of calling function
-
+```
 We will get the following output for the above code snippet:
-
+```
 10
-
-[Execution flow of program](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s10a)
+```
+## [Execution flow of program]
 Python follows the top to bottom execution technique, so every time we create the function, it should be defined on top, before the calling of that function. Interpreter starts the execution of the code from the first line, it executes one statement at a time and this way, the whole program is executed.
 
 If we define any statement inside any function, it will not execute until we call the function explicitly. To understand better, refer to the following example:
-
+```
 # Program to multiply two values:
-
 number1 = 5 #variable definition
-
 number2 = 6 #variable definition
-
+```
 # definition of user defined function that is multi_value.
-
+```
 def multi_value(v1, v2):
+    return v1 * v2
+```
 
-return v1 * v2
-
-# Assigning multi_value() function return value inside the var variable.
-
+# Assigning `multi_value()` function return value inside the var variable.
+```
 var = multi_value(number1,number2)
-
 print(var)
-
+```
 We will get the following output for the above code snippet:
-
+```
 30
+```
+In the above code, the program will execute from the first statement variable initialization. Then it moves to the function and will read the function definition. After that, it goes to var and then calls the `multi_value()` function. When the call goes to function, it executes the return statement and finally, it calls the print statement.
 
-In the above code, the program will execute from the first statement variable initialization. Then it moves to the function and will read the function definition. After that, it goes to var and then calls the multi_value() function. When the call goes to function, it executes the return statement and finally, it calls the print statement.
-
-[Scope of the variable](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s11a)
+## [Scope of the variable]
 In Python, variables are of two types: local variable and global variable. A local variable is that if we declared any variable inside the function then the variable can be accessed only inside the function. If we try to access it out of the function, it is not supported. Please refer to the following example:
-
+```
 def give_int_value():
-
-value1 = 10
-
-return value1
-
+    value1 = 10
+    return value1
 v1 = give_int_value() # Calling the function
-
 print(v1)
-
+```
 We will get the following output for the above code snippet:
-
+```
 10
-
+```
 In the given example, if we call value1 from outside it will give an error, as shown below:
-
+````
 def give_int_value():
-
-value1 = 10
-
-return value1
-
+    value1 = 10
+    return value1
 v1 = give_int_value()
-
 print(v1)
-
 print(value1)
-
+````
 We will get the following output for the above code snippet:
-
+```
 10
-
 NameError: name 'value1' is not defined
-
-In the above code snippet, the sequence will print v1 value in the first place, that is 10, and then it produces the error, which means the value1 is a local variable for the give_int_value() function.
+```
+In the above code snippet, the sequence will print v1 value in the first place, that is 10, and then it produces the error, which means the `value1` is a local variable for the `give_int_value()` function.
 
 Now, we are going to see a global variable with the same example:
-
+````
 value1 = 10 #global variable
-
 def give_int_value():
-
-return value1
-
+    return value1
 v1 = give_int_value()
-
 print(v1)
-
 print(value1)
-
+````
 We will get the following output for the above code snippet:
-
+```
 10
-
 10
-
+```
 In the above example the first statement of this program is value1 declaration. The global variable definition should be above in the code. If we define a variable in all the blocks, it is called a global variable and it can be accessed in any blocks of our code. At the time of variable definition, it is stored in the memory in the first place in comparison to others. So by default, its scope is increased.
 
-["if" conditional statement with nested conditions](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s12a)
-The if statement is known as the conditional statement and it is used in programming for validation purpose. On the basis of validation results, it changes the program behavior. Let's take a look at the below example:
-
+## ["if" conditional statement with nested conditions]
+The `if` statement is known as the conditional statement and it is used in programming for validation purpose. On the basis of validation results, it changes the program behavior. Let's take a look at the below example:
+```
 if val > 0:
-
-print " val is positive value."
-
-When we use the if statement, in the backend, it always executes a Boolean expression; for, example if the condition is true then it will execute the statement otherwise it will return nothing. This is an example of a single if statement: to complete the sequence, we write the if statement with else. It is prevention which saves our program from the exception. In programming, it is the standard, which we should follow, that is, if statement with else. Please refer to the following example:
-
+    print " val is positive value."
+```
+When we use the `if` statement, in the backend, it always executes a Boolean expression; for, example if the condition is true then it will execute the statement otherwise it will return nothing. This is an example of a single if statement: to complete the sequence, we write the if statement with else. It is prevention which saves our program from the exception. In programming, it is the standard, which we should follow, that is, `if` statement with else. Please refer to the following example:
+````
 if val > 18:
-
-print (" You are Adult.")
-
+    print (" You are Adult.")
 else:
-
-print ("You are under age.")
+    print ("You are under age.")
+````
 
 So, if the first condition is false then the program goes to the second condition.
 
 We can also write back to back if and else condition, as per the user's problem statement. This helps to manage the program more effectively. The elif statement is an abbreviation of else…if.
 
 Please refer to the following example:
-
+```
 v1 = 6
-
 v2 = 8
-
 # Nested if statement
-
-if v1 < v2:
-
-print (v1, "is less than", v2)
-
+if v1 < v2: 
+    print (v1, "is less than", v2)
 elif v1 > v2:
-
-print (v1, "is greater than", v2)
-
+    print (v1, "is greater than", v2)
 else:
-
-print (v1, "and", v2, "are equal")
-
+    print (v1, "and", v2, "are equal")
+```
 We will get the following output for the above code snippet:
-
+```
 6 is less than 8
-
+```
 In the above mentioned code, each statement is checked in order. If the first is false, it will check the next, and so on. If one of them is true, the corresponding code will execute, and the statement ends. If more than one condition is true, only the first true statement will execute.
 
 Let's try nested conditions with functions. We are going to check what the legal age for election in India is, in this example:
-
+```
 age = 18
-
 # function definition with nested condition.
-
 def age_check(v1):
-
-if v1 > 18:
-
-print("Eligible for voting.")
-
-elif v1 == 18:
-
-print("Congratulation now you are eligible for voting.")
-
-else:
-
-print("Not eligible for voting.")
-
+    if v1 > 18:
+      print("Eligible for voting.")
+    elif v1 == 18:
+      print("Congratulation now you are eligible for voting.")
+    else:
+      print("Not eligible for voting.")
 # calling function by parsing age variable.
-
 age_check(age)
-
+```
 We will get the following output for the above code snippet:
-
+```
 Congratulation now you are eligible for voting.
+```
+In the above program, we defined a global variable age. We defined function `age_check()` with nested conditions and called the function with age variable parsed. It checks the first statement; if it is `FALSE`, it moves to the next. In the second it is `TRUE`, so the statement gets executed and the next check is stopped.
 
-In the above program, we defined a global variable age. We defined function age_check() with nested conditions and called the function with age variable parsed. It checks the first statement; if it is FALSE, it moves to the next. In the second it is TRUE, so the statement gets executed and the next check is stopped.
-
-We have one method that is input() for taking input from the user, that means we will get to work on dynamic variables. Please refer to the following example:
-
+We have one method that is `input()` for taking input from the user, that means we will get to work on dynamic variables. Please refer to the following example:
+```
 # function definition with nested condition.
-
 def age_check(v1):
-
-if v1 > 18:
-
-print("Eligible for voting.")
-
-elif v1 == 18:
-
-print("Eligible for voting.")
-
-else:
-
-print("Not eligible for voting.")
-
+    if v1 > 18:
+      print("Eligible for voting.")
+    elif v1 == 18:
+      print("Eligible for voting.")
+    else:
+      print("Not eligible for voting.")
 # function for taking input from user
-
 def age_input():
-
-# defining age variable, which is taking input from user.
-
-age = input("Enter your age: ")
-
+    # defining age variable, which is taking input from user.
+    age = input("Enter your age: ")
 # Checking variable that is it not null.
-
-if age!='':
-
-# when if statement is TRUE then it will call function.
-
-age_check(int(age)) # example for type casting.
-
-else:
-
-# It is the example of recursive function or calling function from inside the function.
-
+    if age!='':
+      # when if statement is TRUE then it will call function.
+      age_check(int(age)) # example for type casting.
+    else:
+      # It is the example of recursive function or calling function from inside the function.
+      age_input()
 age_input()
-
-age_input()
-
+```
 We will get the following output for the above code snippet:
-
+```
 Enter your age:
-
 User press Enter key
-
 Enter your age:
 
 24
-
 Eligible for voting.
+```
+In the above mentioned code, we used the `input()` built-in function for taking input from the user. We used type casting, recursive call of function into the program. Typecast is required in the program because when we take input from user it considers that the default data type of value is string, so for checking we have to typecast string value from `str` to `int` at the time of passing the variable. By using recursive call we resolve one issue which can arise at the time of input, i.e. if a user presses enter then it will send blank as input. In the above program, it will call the `age_input()` function first and then check if the user has given a valid input. After that, it calls the `age_check()` function and gives output as per input check.
 
-In the above mentioned code, we used the input() built-in function for taking input from the user. We used type casting, recursive call of function into the program. Typecast is required in the program because when we take input from user it considers that the default data type of value is string, so for checking we have to typecast string value from str to int at the time of passing the variable. By using recursive call we resolve one issue which can arise at the time of input, i.e. if a user presses enter then it will send blank as input. In the above program, it will call the age_input() function first and then check if the user has given a valid input. After that, it calls the age_check() function and gives output as per input check.
-
-[Loops](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s13a)
+## [Loops]
 A loop is a programming function, which iterates a statement based on specified conditions. In this chapter we will learn about different types of loop.
 
 [The while loop](https://tinnakorn.cs.rmu.ac.th/Courses/Tutorial/Python.Django.Designing.Microservices/OEBPS/toc.xhtml#s14a)
